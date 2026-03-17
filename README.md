@@ -14,7 +14,6 @@ A desktop application for managing a library — built with Python (Tkinter) and
 - Browse and search available books
 - Borrow and return books
 - View current borrowings and history
-- Request book renewals (limited to one per borrow, non-overdue only)
 
 ## Tech Stack
 
@@ -46,8 +45,8 @@ Key database features: stored procedures (`borrowbook`, `returnbook`), triggers 
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/library-management-system.git
-cd library-management-system
+git clone https://github.com/YOUR_USERNAME/Library-Management-DB.git
+cd Library-Management-DB
 ```
 
 ### 2. Install Python dependencies
@@ -93,7 +92,7 @@ python Frontend__1_.py
 ## Project Structure
 
 ```
-library-management-system/
+Library-Management-DB/
 ├── Frontend__1_.py     # Main application
 ├── SQL.sql             # Database schema, seed data, triggers & procedures
 ├── .env.example        # Environment variable template
